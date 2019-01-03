@@ -1,3 +1,23 @@
+Contents
+* [Global Namespace sql](#global-namespace-sql)
+  * [Open](#open)
+  * [Flush](#flush)
+  * [Clear](#clear)
+* [SQLite database instance](#sqlite-database-instance)
+  * [Execute](#execute)
+  * [Work](#work)
+  * [GetDatabasePath](#getdatabasepath)
+  * [Flush](#flush-1)
+  * [Clear](#clear-1)
+* [Retrieving SQLite query results](#retrieving-sqlite-query-results)
+  * [GetColumnCount](#getcolumncount)
+  * [GetName](#getname)
+  * [GetType](#gettype)
+  * [GetID](#getid)
+  * [Reading data from the row](#reading-data-from-the-row)
+-----------------
+
+
 # Global Namespace sql
 
 ### Open
